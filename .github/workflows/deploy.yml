@@ -26,4 +26,4 @@ jobs:
           aws-region: ap-northeast-1
 
       - name: Sync to S3
-        run: aws s3 sync ./build s3://my-pipeline-bucket-surendar --delete
+        run: aws s3 sync ./build s3://my-pipeline-bucket-surendar009 --delete
